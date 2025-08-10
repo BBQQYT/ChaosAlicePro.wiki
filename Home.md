@@ -14,12 +14,12 @@
 
 ### Для пользователей
 
-*   **[Начало работы](https://github.com/YOUR_USERNAME/ChaosAlicePro/wiki/Getting-Started)** — Как установить приложение и настроить API-ключи.
-*   **[Возможности](https://github.com/YOUR_USERNAME/ChaosAlicePro/wiki/Features)** — Подробное описание всех функций приложения.
-*   **[Настройки](https://github.com/YOUR_USERNAME/ChaosAlicePro/wiki/Settings)** — Руководство по всем доступным настройкам.
+*   **[Начало работы](https://github.com/BBQQYT/ChaosAlicePro/wiki/Getting-Started)** — Как установить приложение и настроить API-ключи.
+*   **[Возможности](https://github.com/BBQQYT/ChaosAlicePro/wiki/Features)** — Подробное описание всех функций приложения.
+*   **[Настройки](https://github.com/BBQQYT/ChaosAlicePro/wiki/Settings)** — Руководство по всем доступным настройкам.
 
 ### Для разработчиков
 
-*   **[Архитектура проекта](https://github.com/YOUR_USERNAME/ChaosAlicePro/wiki/Project-Architecture)** — Технический обзор проекта.
-*   **[Сборка из исходников](https://github.com/YOUR_USERNAME/ChaosAlicePro/wiki/Building-from-Source)** — Как скомпилировать и запустить проект на своем устройстве.
-*   **[Как добавить новую тему](https://github.com/YOUR_USERNAME/ChaosAlicePro/wiki/How-to-Add-a-New-Theme)** — Руководство по расширению системы тем.
+*   **[Архитектура проекта](https://github.com/BBQQYT/ChaosAlicePro/wiki/Project-Architecture)** — Технический обзор проекта.
+*   **[Сборка из исходников](https://github.com/BBQQYT/ChaosAlicePro/wiki/Building-from-Source)** — Как скомпилировать и запустить проект на своем устройстве.
+*   **[Как добавить новую тему](https://github.com/BBQQYT/ChaosAlicePro/wiki/How-to-Add-a-New-Theme)** — Руководство по расширению системы тем.
