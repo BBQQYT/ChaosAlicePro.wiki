@@ -4,7 +4,7 @@
 
 ## 1. Установка
 
-Вы можете скачать последнюю версию приложения в формате `.apk` со страницы **[Releases](https://github.com/YOUR_USERNAME/ChaosAlicePro/releases)** вашего репозитория.
+Вы можете скачать последнюю версию приложения в формате `.apk` со страницы **[Releases](https://github.com/BBQQYT/ChaosAlicePro/releases)** вашего репозитория.
 
 ## 2. Первый запуск
 
